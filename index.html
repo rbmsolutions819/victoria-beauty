@@ -1577,7 +1577,7 @@ const RBM_ACCESO = (() => { try {
 } catch { return /[?&#]rbm\b/.test(location.href); } })();
 let sesionEmail = NICOLE_EMAIL, nUsuario = RBM_ACCESO ? RBM_EMAIL : NICOLE_EMAIL;
 const NTFY_TEMA = "";  // ya no se usa ntfy
-const AVISOS_URL = "";  // servicio de avisos (Cloudflare Worker, carpeta avisos/): manda la notificación al celular de la administradora aunque la app esté cerrada
+const AVISOS_URL = "https://victoria-avisos.rbmsolutions819.workers.dev";  // servicio de avisos (Cloudflare Worker, carpeta avisos/): manda la notificación al celular de la administradora aunque la app esté cerrada
 // Videos que la administradora sube a la carpeta "Videos" del Drive; la tarea diaria los comprime y los agrega aquí.
 const VIDEOS = [];
 const TRABAJOS = ["img/trabajos/6d-1.jpg", "img/trabajos/cejas-1.jpg", "img/trabajos/lifting-5.jpg", "img/trabajos/maq-1.jpg", "img/trabajos/fantasia-5.jpg", "img/trabajos/4d-1.jpg", "img/trabajos/peinado-1.jpg", "img/trabajos/ondas-1.jpg", "img/trabajos/volumen-1.jpg", "img/trabajos/cejas-3.jpg", "img/trabajos/lifting-1.jpg", "img/trabajos/3d-1.jpg", "img/trabajos/maq-2.jpg", "img/trabajos/fantasia-2.jpg", "img/trabajos/6d-2.jpg", "img/trabajos/cejas-7.jpg", "img/trabajos/lifting-7.jpg", "img/trabajos/peinado-2.jpg", "img/trabajos/ondas-2.jpg", "img/trabajos/rimel-1.jpg", "img/trabajos/4d-2.jpg", "img/trabajos/cejas-5.jpg", "img/trabajos/maq-3.jpg", "img/trabajos/fibras-1.jpg", "img/trabajos/lifting-3.jpg", "img/trabajos/5d-1.jpg"];
